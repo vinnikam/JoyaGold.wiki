@@ -1,3 +1,9 @@
 ## Joya Gold - La tienda
 
-La tienda JoyaGold requiere un sistema web que permita registrar un producto nuevo a la venta con los siguientes campos: Nombre, Material, Tipo, Precio y otros campos que puedas considerar de una joyería. Adicional al registro poder ver el listado de productos registrados en una tabla con los siguientes columnas. Nombre, material (oro, plata), Tipo (anillo, cadena, reloj), precio y una columna de Acciones que va a contener tres botones (Ver detalle, Editar y Eliminar).
+La tienda JoyaGold es un sistema web para gestionar productos para un sistema de ventas. 
+
+Se construye con 2 componentes BackEnd usando el framework SpringBoot, usando lenguaje java. 
+La persistencia del Backend usa motor de base de datos Oracle. 
+El componente front se desarrolla usando del framework Angular para el acceso a las operaciones disponibles desde el BackEnd. 
+
+Esta versión no implementa métodos de autenticación ni autorización, se espera realizarlo en siguientes versiones.  
