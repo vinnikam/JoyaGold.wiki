@@ -1,8 +1,7 @@
-##### Planeación
-* [Contrato](contrato_aplicacion) 
+
 ----
 ##### Análisis
-* Firma de contrato
+* [Modelo Entidad Relación](modelo_entidad_relacion)
 * [Listado Casos Uso](lista_casos_uso)
 ----
 ##### Diseño
