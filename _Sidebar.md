@@ -1,11 +1,11 @@
 
 ----
 ##### Análisis
-* [Modelo Entidad Relación](modelo_entidad_relacion)
-* [Listado Casos Uso](lista_casos_uso)
+* [Listado Funcionalidades](lista_funcionalidades)
 ----
 ##### Diseño
 * [Diagrama de Clases](Diagrama_clases)
+* [Modelo Entidad Relación](modelo_entidad_relacion)
 ----
 ##### Construcción
 * Firma de contrato
