@@ -1,0 +1,3 @@
+## Joya Gold - La tienda
+
+La tienda JoyaGold requiere un sistema web que permita registrar un producto nuevo a la venta con los siguientes campos: Nombre, Material, Tipo, Precio y otros campos que puedas considerar de una joyería. Adicional al registro poder ver el listado de productos registrados en una tabla con los siguientes columnas. Nombre, material (oro, plata), Tipo (anillo, cadena, reloj), precio y una columna de Acciones que va a contener tres botones (Ver detalle, Editar y Eliminar).
