@@ -7,3 +7,5 @@ La persistencia del Backend usa motor de base de datos Oracle.
 El componente front se desarrolla usando del framework Angular para el acceso a las operaciones disponibles desde el BackEnd. 
 
 Esta versión no implementa métodos de autenticación ni autorización, se espera realizarlo en siguientes versiones.  
+
+**El presente proyecto es de carácter didáctico y se usa como referente para soluciones posteriores**
