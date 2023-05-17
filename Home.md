@@ -8,4 +8,4 @@ El componente front se desarrolla usando del framework Angular para el acceso a 
 
 Esta versión no implementa métodos de autenticación ni autorización, se espera realizarlo en siguientes versiones.  
 
-**El presente proyecto es de carácter didáctico y se usa como referente para soluciones posteriores**
+_**El presente proyecto es de carácter didáctico y se usa como referente para soluciones posteriores**_
