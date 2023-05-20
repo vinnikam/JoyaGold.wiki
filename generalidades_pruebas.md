@@ -8,8 +8,9 @@ Se verifica la consulta de las tablas de referencia:
 
 Finalmente se verifican las inserciones a través del método que consulta todos los Productos Creados. 
 |Tabla Productos| 
-|![image](https://github.com/vinnikam/JoyaGold/assets/54365595/b4fa7c58-1ccf-423a-bd21-1914dbcba226)|
 |--|
+|![image](https://github.com/vinnikam/JoyaGold/assets/54365595/b4fa7c58-1ccf-423a-bd21-1914dbcba226)|
+
 
 
 
