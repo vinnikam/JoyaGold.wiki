@@ -8,11 +8,11 @@
 * [Modelo Entidad Relación](modelo_entidad_relacion)
 ----
 ##### Construcción
-* Firma de contrato
+* [Generalidades](generalidades_de_construccion)
 ----
 ##### Pruebas
-* Firma de contrato
+* [Generalidades](generalidades_pruebas)
 ----
 ##### Implantación
-* Firma de contrato
+* [Generalidades](generalidades_implantacion)
 ----
